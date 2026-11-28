@@ -7,7 +7,7 @@
 A Free-Write documentary and community exploration. Champaign-Urbana, Illinois, is the baseline for investigating creative communities, independent culture and meaningful everyday life.
 
 ## Start here
-- [Community shortlist](communities.csv): 13 candidate communities plus the baseline, with research leads and empty visit fields.
+- [Community shortlist](communities.csv): 26 candidate communities plus the baseline, with research leads and empty visit fields.
 - [Production notebook](production.md): documentary concept, travel clusters, interviews and filming ethics.
 - [Field notes template](field-notes/template.md): copy for each community visit.
 
@@ -22,5 +22,7 @@ Explore Bloomington, Indiana; Yellow Springs, Ohio; and Athens, Ohio. Dates, lod
 
 ## Workflow
 Use one issue per destination and labels such as research, planned, visited and return-visit. Keep public-facing research and sanitized reflections here. Keep identifying details, private interviews, travel dates, lodging and original footage in secure separate storage.
+
+The shortlist now includes Pacific coastal towns, inland mountain communities and high-desert arts centers. Compare day-to-day access to nature as well as creative culture.
 
 The community links are research leads; confirm details before making travel or relocation decisions.
