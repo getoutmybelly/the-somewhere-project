@@ -6,8 +6,12 @@
 
 A Free-Write documentary and community exploration. Champaign-Urbana, Illinois, is the baseline for investigating creative communities, independent culture and meaningful everyday life.
 
+## Interactive atlas
+
+The website is built in `index.html` with its data in `cities.js`. It has region, landscape, search and SW career filters, locally saved destinations and shareable shortlist links. To publish, go to Settings → Pages → Deploy from a branch → main → / (root) → Save. The expected site URL is https://getoutmybelly.github.io/the-somewhere-project/ after GitHub deploys it.
+
 ## Start here
-- [Community shortlist](communities.csv): 26 candidate communities plus the baseline, with research leads and empty visit fields.
+- [Community shortlist](communities.csv): 34 candidate communities plus the baseline, with research leads and empty visit fields.
 - [Production notebook](production.md): documentary concept, travel clusters, interviews and filming ethics.
 - [Field notes template](field-notes/template.md): copy for each community visit.
 
