@@ -1,2 +1,26 @@
-# the-somewhere-project
-A creative road trip exploring community, culture, connection and belonging
+# The Somewhere Project
+
+*A creative road trip exploring community, culture, connection and belonging.*
+
+### Searching for a place to belong.
+
+A Free-Write documentary and community exploration. Champaign-Urbana, Illinois, is the baseline for investigating creative communities, independent culture and meaningful everyday life.
+
+## Start here
+- [Community shortlist](communities.csv): 13 candidate communities plus the baseline, with research leads and empty visit fields.
+- [Production notebook](production.md): documentary concept, travel clusters, interviews and filming ethics.
+- [Field notes template](field-notes/template.md): copy for each community visit.
+
+## Research approach
+Compare culture beyond campus, independent venues, people across ages, affordability, diversity and belonging, nature, accessibility and viable employment. The list is a subjective starting hypothesis, not a verified ranking of living conditions. Housing, jobs and licensing requirements must be checked separately.
+
+## Episode 0: Before I Left Champaign
+Capture the everyday culture of Champaign-Urbana and use it as a reference point for subsequent community explorations.
+
+## Proposed pilot
+Explore Bloomington, Indiana; Yellow Springs, Ohio; and Athens, Ohio. Dates, lodging, routes and events are not finalized.
+
+## Workflow
+Use one issue per destination and labels such as research, planned, visited and return-visit. Keep public-facing research and sanitized reflections here. Keep identifying details, private interviews, travel dates, lodging and original footage in secure separate storage.
+
+The community links are research leads; confirm details before making travel or relocation decisions.
