@@ -10,7 +10,15 @@ What makes a place feel like somewhere you belong? Explore this through ordinary
 - Great Lakes: Kalamazoo MI, Ann Arbor MI, Oberlin OH.
 - Eastern extension: Northampton MA.
 
+- Mountain West: Fort Collins CO, Durango CO, Missoula MT.
+- Southwest: Santa Fe NM, Flagstaff AZ.
+- Pacific Northwest: Bellingham WA, Port Townsend WA, Astoria OR, Eugene OR, Ashland OR.
+- California Coast: Arcata CA, Santa Cruz CA, San Luis Obispo CA.
+
 These are planning clusters, not verified driving routes or dates.
+
+## Western landscape study
+Compare mountain, high-desert, redwood and saltwater settings against the prairie baseline. Record whether access to nature is practical during an ordinary workweek, not just on vacation. Ask residents about seasonal weather, wildfire smoke, housing, transportation and access to creative communities. Distinguish direct shoreline access from inland towns with coastal day trips. Film mountain dawns, coastal sunsets, river walks and the relationship of local culture to landscape.
 
 ## Episode format (8–15 minutes, adjustable)
 1. Arrival: a sunrise or road scene; first impressions.
